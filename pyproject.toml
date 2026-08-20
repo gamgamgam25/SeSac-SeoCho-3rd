@@ -7,11 +7,14 @@ authors = [
     { name = "gamgamgam25", email = "gamgam9301@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
-
-[project.scripts]
-sesac = "sesac:main"
+dependencies = [
+    "jupyter>=1.1.1",
+]
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+package = false
+
